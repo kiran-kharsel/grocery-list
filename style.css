@@ -65,7 +65,7 @@ body {
 
 .list-container .list-item{
     padding: 10px 15px;
-    border-bottom: 1px solid grey;
+    border-bottom: 2px solid grey;
     display: flex;
     align-items: center;
     gap: 10px;
